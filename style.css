@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9375rem;
+}
+
+body {
+  background-color: hsl(233, 47%, 7%);
+}
+
+#container {
+  background-color: hsl(244, 38%, 16%);
+  width: 20.3125rem;
+  margin: auto;
+  margin-top: 3.125rem;
+  border-radius: 0.625rem;
+}
+
+.component-text {
+  background-color: hsl(244, 38%, 16%);
+  width: 16.25rem;
+  margin: auto;
+  margin-top: 1.875rem;
+}
+
+.bg-img {
+  background: url(images/header-mobile.jpg) no-repeat;
+  height: 15rem;
+  width: 20.3125rem;
+  background-size: contain;
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.overlay {
+  background: hsl(277deg, 100%, 50%, 0.45);
+  overflow: hidden;
+  height: 100%;
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.overlay2 {
+  height: 100%;
+  background: hsl(293, 42%, 35%, 0.27);
+  mix-blend-mode: color-burn;
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.main-heading {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.625rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.main-heading > span {
+  color: hsl(277, 64%, 61%);
+  font-size: 1em;
+}
+
+.main-paragraph {
+  color: hsla(0, 0%, 100%, 0.75);
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 1.25rem;
+  margin-bottom: 1.875rem;
+}
+
+.STATS {
+  color: hsla(0, 0%, 100%, 0.75);
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 1.5625rem;
+  padding-bottom: 1.875rem;
+  list-style: none;
+}
+
+.STATS > li > h2 {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.3em;
+}
+
+.STATS > li {
+  padding-bottom: 1.5625rem;
+}
+
+span {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+.attribution {
+  bottom: 0;
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  text-align: center;
+  color: hsla(0, 0%, 100%, 0.75);
+  margin-top: 0.625rem;
+}
+
+.attribution a {
+  text-decoration: underline;
+  color: hsla(0, 0%, 100%, 0.75);
+  font-weight: bold;
+}
+
+.attribution a:hover {
+  color: hsl(277, 64%, 61%);
+}
+
+/* Desktop styles */
+@media screen and (min-width: 768px) {
+  #container {
+    width: 68.75rem;
+    height: 31.25rem;
+    display: flex;
+    flex-direction: row-reverse;
+    border-radius: 0.625rem;
+  }
+
+  .component-text {
+    width: 23.125rem;
+    margin-left: 3.125rem;
+    margin-top: 3.125rem;
+  }
+
+  .main-heading {
+    font-size: 2em;
+    text-align: left;
+  }
+
+  .STATS {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5rem;
+    text-align: left;
+  }
+
+  .main-paragraph {
+    text-align: left;
+    line-height: 1.7;
+    margin-top: 1.875rem;
+  }
+
+  .bg-img {
+    background: url(images/desktop-header.jpg);
+    height: 31.25rem;
+    width: 33.75rem;
+    background-size: cover;
+    border-radius: 0 0.625rem 0.625rem 0;
+  }
+
+  .overlay {
+    background: hsl(277deg, 100%, 50%, 0.45);
+    overflow: hidden;
+    height: 100%;
+    border-radius: 0 0.625rem 0.625rem 0;
+  }
+
+  .overlay2 {
+    height: 100%;
+    background: hsl(293, 42%, 35%, 0.27);
+    mix-blend-mode: color-burn;
+    border-radius: 0 0.625rem 0.625rem 0;
+  }
+
+  .attribution {
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    text-align: center;
+    color: hsla(0, 0%, 100%, 0.75);
+    margin-top: 0.9375rem;
+  }
+
+  .attribution a {
+    text-decoration: none;
+    color: hsla(0, 0%, 100%, 0.75);
+    font-weight: bold;
+  }
+
+  .attribution a:hover {
+    color: hsl(277, 64%, 61%);
+  }
+}
